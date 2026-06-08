@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University Student Registration</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <header class="form-header">
+        <h1>Student Registration Form</h1>
+        <p>Complete the form below to register for university enrollment.</p>
+      </header>
+
+      <form id="registration-form" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" required placeholder="Jane Doe" />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="studentId">Student ID</label>
+            <input type="text" id="studentId" name="studentId" required placeholder="U12345678" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required placeholder="jane.doe@university.edu" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890" />
+          </div>
+
+          <div class="form-group">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="major">Major / Program</label>
+            <select id="major" name="major" required>
+              <option value="">Select a major</option>
+              <option>Computer Science</option>
+              <option>Business Administration</option>
+              <option>Engineering</option>
+              <option>Biological Sciences</option>
+              <option>Psychology</option>
+              <option>Architecture</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="year">Year of Study</label>
+            <select id="year" name="year" required>
+              <option value="">Select year</option>
+              <option>First Year</option>
+              <option>Second Year</option>
+              <option>Third Year</option>
+              <option>Fourth Year</option>
+              <option>Graduate</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Mailing Address</label>
+          <textarea id="address" name="address" rows="4" placeholder="123 University Ave, City, State"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="emergencyName">Emergency Contact Name</label>
+          <input type="text" id="emergencyName" name="emergencyName" placeholder="John Doe" />
+        </div>
+
+        <div class="form-group">
+          <label for="emergencyPhone">Emergency Contact Phone</label>
+          <input type="tel" id="emergencyPhone" name="emergencyPhone" placeholder="(123) 456-7890" />
+        </div>
+
+        <fieldset class="fieldset-inline">
+          <legend>Enrollment Status</legend>
+          <label><input type="radio" name="status" value="Full-Time" checked /> Full-Time</label>
+          <label><input type="radio" name="status" value="Part-Time" /> Part-Time</label>
+        </fieldset>
+
+        <div class="form-group checkbox-group">
+          <label><input type="checkbox" id="agree" name="agree" required /> I confirm that the information provided is accurate.</label>
+        </div>
+
+        <button type="submit" class="submit-button">Submit Registration</button>
+        <p id="message" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
