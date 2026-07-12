@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive CSS Layout</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <a href="#" class="brand">StudioLayout</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Designing flexible pages that feel right on every screen.</h1>
+          <p>
+            This webpage combines Flexbox for alignment, Grid for structure, and
+            responsive media queries to create a polished experience for mobile,
+            tablet, and desktop users.
+          </p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">Explore Services</a>
+            <a href="#about" class="btn btn-secondary">Learn More</a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <h3>Quick Overview</h3>
+          <ul class="metric-list">
+            <li><span>Flexbox</span><strong>Used</strong></li>
+            <li><span>CSS Grid</span><strong>Used</strong></li>
+            <li><span>Media Queries</span><strong>Enabled</strong></li>
+          </ul>
+        </aside>
+      </section>
+    </header>
+
+    <main class="main-layout">
+      <section class="panel" id="about">
+        <h2>Why this layout works</h2>
+        <p>
+          The main content area uses CSS Grid to organize sections with balance and
+          clear hierarchy, while the navigation and hero section rely on Flexbox for
+          smooth alignment and spacing.
+        </p>
+
+        <div class="features">
+          <article class="card">
+            <h3>Flexible</h3>
+            <p>Content adjusts fluidly with relative units and responsive rules.</p>
+          </article>
+          <article class="card">
+            <h3>Structured</h3>
+            <p>Grid creates a strong visual framework for multi-column sections.</p>
+          </article>
+          <article class="card">
+            <h3>Readable</h3>
+            <p>Clear spacing and intuitive flow improve the experience on all devices.</p>
+          </article>
+          <article class="card">
+            <h3>Accessible</h3>
+            <p>Readable typography and simple navigation support better usability.</p>
+          </article>
+        </div>
+      </section>
+
+      <aside class="panel sidebar" id="services">
+        <h3>Highlights</h3>
+        <ul>
+          <li>Responsive breakpoints for tablet and mobile</li>
+          <li>Clean visual hierarchy with balanced spacing</li>
+          <li>Modern layout techniques without frameworks</li>
+        </ul>
+      </aside>
+    </main>
+
+    <footer class="footer" id="contact">
+      <p>Built with Flexbox, Grid, and responsive design principles.</p>
+    </footer>
+  </body>
+</html>
